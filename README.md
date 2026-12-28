@@ -55,7 +55,6 @@ Análise da renda mensal considerando diferentes grupos:
 Foram utilizadas principalmente a **média**, o **desvio-padrão** e o **coeficiente de variação**.
 
 ## Tecnologias utilizadas
-
 - R
 - RStudio
 - Microsoft Excel
