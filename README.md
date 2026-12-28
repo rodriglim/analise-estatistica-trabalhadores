@@ -1,7 +1,5 @@
 # Análise Estatística de uma Amostra de Trabalhadores
 
-Trabalho prático desenvolvido para a disciplina de **Estatística Aplicada às Ciências Sociais I**, do curso de **Ciências Econômicas** da Universidade Estadual de Feira de Santana (UEFS).
-
 ## Sobre o projeto
 
 O projeto consiste na aplicação de técnicas de Estatística Descritiva para analisar uma amostra de 200 trabalhadores.
